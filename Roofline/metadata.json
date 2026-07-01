@@ -1,0 +1,6 @@
+{
+  "name": "Roofline Properties",
+  "description": "An avant-garde, highly immersive real estate web experience featuring fluid mouse-inertia floating images, organic card-assembly layout, page-transition overlays, and responsive page routing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
